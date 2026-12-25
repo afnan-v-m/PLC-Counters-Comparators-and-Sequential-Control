@@ -96,7 +96,7 @@ Practiced bidirectional counting, resetting and loading preset values.
 
 **Ref 1 – CTU, CTD and CTUD implementation**
 
-![PLC Counters](images/01-plc-counter-function-blocks.webp)
+![PLC Counters](https://github.com/afnan-v-m/PLC-Counters-Comparators-and-Sequential-Control/blob/main/Screenshot%202026-12-25%20154304.png)
 
 ---
 
@@ -183,7 +183,7 @@ To develop a continuous pulse generation system that counts pulses, detects when
 
 **Ref 2 – Continuous pulse generation and counter-based alarm logic**
 
-![Counter Based Alarm](images/02-pulse-counter-alarm-system.webp)
+![Counter Based Alarm](https://github.com/afnan-v-m/PLC-Counters-Comparators-and-Sequential-Control/blob/main/Screenshot%202026-12-25%20171553.png)
 
 ---
 
@@ -201,7 +201,7 @@ To activate two outputs sequentially for five seconds each using a single input.
 
 **Ref 3 – Experiment 12 problem statement**
 
-![Experiment 12 Requirement](images/03-sequential-output-task.webp)
+![Experiment 12 Requirement](https://github.com/afnan-v-m/PLC-Counters-Comparators-and-Sequential-Control/blob/main/Screenshot%202026-12-25%20175031.png)
 
 #### Function Blocks Used
 
@@ -231,7 +231,7 @@ Total sequence duration: 10 seconds.
 
 **Ref 4 – Sequential output activation implementation**
 
-![Experiment 12 Implementation](images/04-sequential-output-implementation.webp)
+![Experiment 12 Implementation](https://github.com/afnan-v-m/PLC-Counters-Comparators-and-Sequential-Control/blob/main/Screenshot%202026-12-25%20175116.png)
 
 #### Industrial Applications
 
@@ -260,7 +260,7 @@ Target sequence duration: 12 seconds.
 
 **Ref 5 – Experiment 13 problem statement**
 
-![Experiment 13 Requirement](images/05-counter-traffic-light-task.webp)
+![Experiment 13 Requirement](https://github.com/afnan-v-m/PLC-Counters-Comparators-and-Sequential-Control/blob/main/Screenshot%202026-12-25%20201611.png)
 
 #### Function Blocks Used
 
@@ -333,11 +333,11 @@ The green light duration is controlled by the five-second TON timer.
 
 **Ref 6 – Pulse generation, counter operation and comparison logic**
 
-![Traffic Light Counter Logic](images/06-traffic-light-counter-implementation.webp)
+![Traffic Light Counter Logic](https://github.com/afnan-v-m/PLC-Counters-Comparators-and-Sequential-Control/blob/main/Screenshot%202026-12-25%20202243.png)
 
 **Ref 7 – Output interlocking and automatic counter reset**
 
-![Traffic Light Comparison Logic](images/07-traffic-light-comparison-reset.webp)
+![Traffic Light Comparison Logic](https://github.com/afnan-v-m/PLC-Counters-Comparators-and-Sequential-Control/blob/main/Screenshot%202026-12-25%20202303.png)
 
 #### Design Features
 
